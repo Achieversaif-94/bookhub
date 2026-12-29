@@ -1,0 +1,6 @@
+{
+  "name": "DAILY DRIP // SAIF",
+  "description": "A local-first dark-mode daily reading and habit execution workspace with OCR cleanup, 3-page slice decks, XP progression, and zero-loss JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
